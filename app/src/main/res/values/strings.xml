@@ -1,0 +1,103 @@
+<resources>
+    <string name="app_name">Campus Mart</string>
+
+    <string name="login_title">Welcome Back</string>
+    <string name="login_subtitle">Login to your account</string>
+    <string name="login_email_username_label">Email/Username</string>
+    <string name="login_email_username_placeholder">Enter ur email or username</string>
+    <string name="login_with_email_username">Login with your email</string>
+    <string name="login_password_label">Password</string>
+    <string name="login_password_placeholder">Enter your password</string>
+    <string name="login_show_password">Show password</string>
+    <string name="login_hide_password">Hide password</string>
+    <string name="login_forgot_password">Forgot Password?</string>
+    <string name="login_sign_in">Login</string>
+    <string name="login_or_continue_with">or continue with</string>
+    <string name="login_continue_university_email">Continue with University Email</string>
+    <string name="login_no_account">Don\'t have an account?</string>
+    <string name="login_sign_up">Sign up</string>
+    <string name="login_status_time">9:41</string>
+    <string name="login_cart_content_description">Shopping cart</string>
+
+    <string name="login_error_fix_fields">Please fix the highlighted fields.</string>
+    <string name="login_error_email_required">Email is required</string>
+    <string name="login_error_username_required">Username is required</string>
+    <string name="login_error_invalid_email">Enter a valid email address</string>
+    <string name="login_error_password_required">Password is required</string>
+    <string name="login_success">Login successful!</string>
+    <string name="login_error_invalid_credentials">Invalid email/username or password.</string>
+    <string name="login_error_unknown">An unknown error occurred during login.</string>
+
+    <!-- Register Strings -->
+    <string name="register_title">Create Account</string>
+    <string name="register_subtitle">Join Campus Mart today</string>
+    <string name="register_select_role">Select Role</string>
+    <string name="register_role_buyer">Buyer</string>
+    <string name="register_role_seller">Seller</string>
+    <string name="register_full_name_label">Full Name</string>
+    <string name="register_full_name_placeholder">Enter your full name</string>
+    <string name="register_username_label">Username</string>
+    <string name="register_username_placeholder">Choose a username</string>
+    <string name="register_email_label">Email</string>
+    <string name="register_email_placeholder">Enter your email</string>
+    <string name="register_password_label">Password</string>
+    <string name="register_password_placeholder">Create a password</string>
+    <string name="register_contact_label">Contact</string>
+    <string name="register_contact_placeholder">Enter your contact number(2567&#8230;)</string>
+    <string name="register_upload_photo_label">Upload Profile Photo</string>
+    <string name="register_upload_photo_placeholder">Click to upload image</string>
+
+    <!-- Seller Specific Strings -->
+    <string name="register_instagram_label">Instagram Username (Optional)</string>
+    <string name="register_instagram_placeholder">@username</string>
+    <string name="register_twitter_label">Twitter Username (Optional)</string>
+    <string name="register_twitter_placeholder">@username</string>
+    <string name="register_whatsapp_label">WhatsApp Number</string>
+    <string name="register_whatsapp_placeholder">e.g. 2567&#8230;</string>
+    <string name="register_store_name_label">Store Name</string>
+    <string name="register_store_name_placeholder">Your store name</string>
+    <string name="register_store_description_label">Store Description</string>
+    <string name="register_store_description_placeholder">Tell us about your store</string>
+    <string name="register_store_location_label">Store Location</string>
+    <string name="register_category_label">Category</string>
+    <string name="register_category_placeholder">Select a category</string>
+    <string name="register_other_category_label">Other Category</string>
+    <string name="register_other_category_placeholder">Enter your category</string>
+
+    <!-- Buyer Specific Strings -->
+    <string name="register_campus_location_label">Campus Location</string>
+
+    <!-- Location Options -->
+    <string name="location_main_campus">Main Campus</string>
+    <string name="location_kampala_campus">Kampala Campus</string>
+
+    <string name="register_button">Sign Up</string>
+    <string name="register_already_have_account">Already have an account?</string>
+    <string name="register_sign_in">Login</string>
+
+    <!-- Error Strings -->
+    <string name="register_error_invalid_email">Please enter a valid email address</string>
+    <string name="register_error_password_too_short">Password must be at least 6 characters</string>
+    <string name="register_error_confirm_password_required">Please confirm your password</string>
+    <string name="register_error_passwords_do_not_match">Passwords do not match</string>
+    <string name="error_phone_must_start_with_256">Phone number must start with 256</string>
+    <string name="error_email_already_exists">Email already exists</string>
+    <string name="error_phone_already_exists">Phone number already exists</string>
+    <string name="error_whatsapp_required">WhatsApp number is required for sellers</string>
+     <string name="login_error_code_required">Verification code is required</string>
+     <string name="login_error_invalid_code">Please enter a valid 6-digit code</string>
+
+     <!-- Contact Seller Strings -->
+     <string name="contact_seller_title">Contact Seller</string>
+     <string name="contact_seller_verified">Verified Seller</string>
+     <string name="contact_seller_store_unknown">Unknown Store</string>
+     <string name="contact_seller_error">Failed to load seller information</string>
+     <string name="contact_seller_get_in_touch">Get in Touch</string>
+     <string name="contact_seller_whatsapp">Message on WhatsApp</string>
+     <string name="contact_seller_phone">Call Seller</string>
+     <string name="contact_seller_email">Send Email</string>
+     <string name="contact_seller_social_media">Connect on Social Media</string>
+
+     <!-- Common Strings -->
+     <string name="common_back">Back</string>
+ </resources>
